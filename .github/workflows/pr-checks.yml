@@ -19,7 +19,7 @@ concurrency:
 jobs:
   check:
     name: ${{ matrix.check }}
-    runs-on: [self-hosted, simona, mac]
+    runs-on: [self-hosted, simona, Linux, x64, ubuntu, CICD]
     timeout-minutes: 20
     strategy:
       fail-fast: false
